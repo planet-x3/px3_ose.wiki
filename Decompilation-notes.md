@@ -5,13 +5,13 @@ This page is a collection of notes and ideas regarding the topic of static code 
 The code base has grown quite a bit and most of it is entirely PC-specific, so the first step would have to deal with that.
 Certain optimizations would have to be removed.
 
-- Removal of unneeded video code
-- Removal of unneeded audio code
-- Expansion of the `tcall` tail call macro to `call` + `ret` rather than `jmp`
-- Addition of a wrapper function for map access, perhaps abstracted to a macro
-- More comprehensive documentation of calling conventions, either beforehand or during static analysis
+- [x] Removal of unneeded video code
+- [ ] Removal of unneeded audio code
+- [x] Expansion of the `tcall` tail call macro to `call` + `ret` rather than `jmp`
+- [ ] Addition of a wrapper function for map access, perhaps abstracted to a macro
+- [ ] More comprehensive documentation of calling conventions, either beforehand or during static analysis
 
-All this should ideally happen in an independent branch.
+All this should ideally happen in the `static-analysis` branch created for this purpose.
 
 ## Decompilation using Ghidra
 
