@@ -23,6 +23,8 @@ The bash script `get_assets.sh` can pull all the required artwork from folders c
 It expects the respective folders in the parent directory of the px3_ose folder.
 The `assetconv` and `MIDI-Converter` repositories should also go there.
 
+Please note that it is not yet possible to automatically import artwork from a Planet X3 package downloaded from the Steam platform.
+
 ## Building Planet X3 OSE
 
 Once all prerequisites are available, building disk images and running the game in DOSBox can be as simple as typing the following command in a terminal:
