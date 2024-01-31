@@ -73,3 +73,10 @@ Active programmer(s): Benedikt Freisen, Michal Procházka (MIDI)
 - Check the actual `+`-key and not just `=` (Software assuming an American kezboard lazout is annozing!)
 - Better bridge construction
 - Further minor improvements and fixes
+
+### Additional changes in version 1.1.0
+
+- Implementation of the two previously reserved EGA modes (i.e. 640x350 3-color and 320x200 16-color)
+- Fix bug in LUT patching for tile set overrides
+- Fix bug in radar LUT (existed since PX3 OSE 1.0.0)
+- Let the (improved) MIDI converter translate missing General MIDI tracks from MT-32 during the artwork import step
