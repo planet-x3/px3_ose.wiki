@@ -27,6 +27,10 @@ Please note that it is not yet possible to automatically import artwork from a P
 
 ## Building Planet X3 OSE
 
+If you want to build a specific version, check out the respective version tag, eg. 1.0.0, first.
+The aforementioned converters will either have matching version tags or the most recent version can be used for all existing tagged PX3 OSE versions.
+It can be advisable to repeat the game artwork import step and to trigger a clean build whenever you switch between versions, because the import process may differ between versions.
+
 Once all prerequisites are available, building disk images and running the game in DOSBox can be as simple as typing the following command in a terminal:
 
     $> make dosbox_vga
